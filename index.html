@@ -9,7 +9,7 @@
 <style>
 *{box-sizing:border-box;margin:0}
 html,body{height:100%}
-body{font-family:Inter,system-ui,sans-serif;background:radial-gradient(1200px 600px at 70% 10%,#1d3557 0%,#0b1b33 55%,#060e1c 100%);color:#f4efe6;display:flex;align-items:center;justify-content:center;gap:64px;padding:32px;min-height:100vh}
+body{font-family:Inter,system-ui,sans-serif;background:radial-gradient(1200px 600px at 70% 10%,#1d3557 0%,#0b1b33 55%,#060e1c 100%);color:#f4efe6;display:flex;align-items:center;justify-content:center;gap:64px;padding:20px 32px;min-height:100vh}
 .info{max-width:340px}
 .brand{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:.08em;font-size:14px;color:#d4af6a}
 .brand i{width:10px;height:10px;border-radius:50%;background:#d4af6a;display:inline-block}
@@ -20,16 +20,20 @@ p{color:#c9cfdb;line-height:1.55;font-size:16px}
 .screens button:hover,.screens button.on{background:rgba(212,175,106,.15)}
 .screens button.on{border-color:#d4af6a}
 .note{margin-top:22px;font-size:13px;color:#8e98ab}
-.phone{position:relative;width:410px;height:864px;border-radius:58px;background:#05080f;padding:12px;box-shadow:0 0 0 2px #2a3242,0 40px 90px rgba(0,0,0,.55),inset 0 0 0 2px #11161f;flex:none}
-.phone::before{content:"";position:absolute;top:22px;left:50%;transform:translateX(-50%);width:120px;height:32px;border-radius:20px;background:#000;z-index:2}
-.phone iframe{width:100%;height:100%;border:0;border-radius:46px;background:#fff;display:block}
-@media (max-height:900px) and (min-width:701px){.phone{transform:scale(.88);transform-origin:center}}
+.phone{position:relative;height:min(864px,calc(100vh - 40px));aspect-ratio:410/864;border-radius:56px;background:#05080f;padding:11px;box-shadow:0 0 0 2px #2a3242,0 40px 90px rgba(0,0,0,.55),inset 0 0 0 2px #11161f;flex:none}
+.screen{height:100%;border-radius:46px;overflow:hidden;background:#fff;display:flex;flex-direction:column}
+.status{position:relative;height:46px;flex:none;background:#0b1b33;color:#fff;display:flex;align-items:center;justify-content:space-between;padding:6px 30px 0;font-size:14px;font-weight:600}
+.status::after{content:"";position:absolute;top:10px;left:50%;transform:translateX(-50%);width:110px;height:30px;border-radius:18px;background:#000}
+.status .r{display:flex;gap:6px;align-items:center;font-size:12px}
+.bat{width:24px;height:12px;border:1.5px solid #fff;border-radius:4px;padding:1.5px}
+.bat i{display:block;width:80%;height:100%;background:#fff;border-radius:1.5px}
+.phone iframe{flex:1;width:100%;border:0;display:block;background:#fff}
 @media (max-width:700px){
   body{padding:0;display:block;background:#0b1b33}
   .info{display:none}
-  .phone{width:100vw;height:100vh;height:100dvh;border-radius:0;padding:0;box-shadow:none;background:none;transform:none}
-  .phone::before{display:none}
-  .phone iframe{border-radius:0}
+  .phone{width:100vw;height:100vh;height:100dvh;aspect-ratio:auto;border-radius:0;padding:0;box-shadow:none;background:none}
+  .screen{border-radius:0}
+  .status{display:none}
 }
 </style>
 </head>
@@ -44,7 +48,10 @@ p{color:#c9cfdb;line-height:1.55;font-size:16px}
   </div>
   <p class="note">Desde un celular, este mismo link abre la app a pantalla completa.</p>
 </section>
-<div class="phone"><iframe id="app" src="app/bienvenida.html" title="NOVA STAY app"></iframe></div>
+<div class="phone"><div class="screen">
+  <div class="status"><span>9:41</span><span class="r">5G <span class="bat"><i></i></span></span></div>
+  <iframe id="app" src="app/bienvenida.html" title="NOVA STAY app"></iframe>
+</div></div>
 <script>
 var f=document.getElementById('app'),bs=document.querySelectorAll('#screens button');
 bs.forEach(function(b){b.addEventListener('click',function(){f.src=b.dataset.src;bs.forEach(function(x){x.classList.toggle('on',x===b)})})});
