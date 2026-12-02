@@ -1,0 +1,298 @@
+<!DOCTYPE html><html lang="es"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NOVA STAY — Bienvenida</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#C9A45C',
+        'on-accent': '#1B1B1E',
+        'accent-soft': '#FFEFD6',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-soft': '#DCFCE7',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'light-primary': '#0F2342',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1E3050',
+        'light-on-primary-container': '#D7E3FF',
+        'light-secondary': '#775A19',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFEFD6',
+        'light-on-secondary-container': '#412D00',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F7F8FA',
+        'light-on-background': '#1B1B1E',
+        'light-surface': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F5F3F6',
+        'light-surface-container': '#EFEDF0',
+        'light-surface-container-high': '#E9E7EB',
+        'light-on-surface': '#1B1B1E',
+        'light-on-surface-variant': '#5C5E66',
+        'light-outline': '#75777F',
+        'light-outline-variant': '#E1E2EB',
+        'dark-primary': '#B4C7EE',
+        'dark-on-primary': '#061B3A',
+        'dark-primary-container': '#1E3050',
+        'dark-on-primary-container': '#D7E3FF',
+        'dark-secondary': '#E8C176',
+        'dark-on-secondary': '#261900',
+        'dark-secondary-container': '#5D4200',
+        'dark-on-secondary-container': '#FFDEA4',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0D1117',
+        'dark-on-background': '#E4E2E5',
+        'dark-surface': '#131820',
+        'dark-surface-container-lowest': '#0D1117',
+        'dark-surface-container-low': '#1B212B',
+        'dark-surface-container': '#222936',
+        'dark-surface-container-high': '#2C3444',
+        'dark-on-surface': '#F2F0F3',
+        'dark-on-surface-variant': '#C5C6CF',
+        'dark-outline': '#8E9098',
+        'dark-outline-variant': '#2E3646',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '14px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '20px',
+        'section': '24px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Poppins"', 'sans-serif'],
+        'headline': ['"Poppins"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-lg': ['17px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['13px', { lineHeight: '19px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0.4px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '260ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Poppins:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-background text-light-on-background font-body antialiased">
+
+  <div class="relative min-h-screen w-full max-w-[390px] mx-auto bg-light-primary flex flex-col justify-between overflow-hidden">
+    <!-- Hero Hotel Image with Navy Scrim -->
+    <div class="absolute inset-0">
+      <img src="https://lh3.googleusercontent.com/aida/ALJJyrC3YjYEO4JZ3DR98IzpmN4z34y1Dpmpb3Er9WnHSf5X8vegMmfiic8cowIRCCACtTSF3vw_QI3fIRUFn-keL4PLfFq-XDEw0FceXRNp-NuCtioXIx3C26KVT4UVVJY72RHem7x1-z51mS0gBYk_OVTCaUHNauFIzKKc-H9Ep4DrH1UR7K8qj2ubxW-FTdg52hiH9p-lrthIJBoXT5IEz_jc_to0mbnuZdx5JzPGcszg_SJbJUfb2U9a2lrxRQ0" alt="Hotel boutique NOVA STAY al atardecer con piscina iluminada" class="w-full h-full object-cover">
+      <div class="absolute inset-0 bg-gradient-to-b from-light-primary/70 via-light-primary/30 to-light-primary"></div>
+    </div>
+
+    <!-- Top Brand Header -->
+    <header class="relative z-10 px-page-margin pt-12 flex items-center justify-between">
+      <div class="flex items-center gap-gutter-sm">
+        <div class="w-10 h-10 rounded bg-light-surface flex items-center justify-center shadow-sm">
+          <span class="material-symbols-outlined text-[22px] text-accent" style="font-variation-settings: &#39;FILL&#39; 1;">hotel_class</span>
+        </div>
+        <div class="flex flex-col">
+          <span data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-primary tracking-wide">NOVA STAY</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-accent">COLLECTION</span>
+        </div>
+      </div>
+
+      <span data-design-text-token="label-md" class="font-label text-label-md px-3 py-1 rounded-full bg-light-surface/15 text-light-on-primary border border-light-surface/25">
+        ES · USD
+      </span>
+    </header>
+
+    <!-- Bottom Content & Actions -->
+    <main class="relative z-10 px-page-margin pb-10 pt-section flex flex-col gap-section">
+      <div class="flex flex-col gap-gutter-md">
+        <div class="inline-flex items-center gap-gutter-xs self-start px-3 py-1 rounded-full bg-accent-soft text-light-secondary">
+          <span class="material-symbols-outlined text-[14px] text-light-secondary" style="font-variation-settings: &#39;FILL&#39; 1;">verified</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">Hoteles seleccionados</span>
+        </div>
+
+        <h1 data-design-text-token="display-lg-mobile" class="font-headline text-display-lg-mobile text-light-on-primary text-balance">
+          Tu próxima estadía comienza aquí
+        </h1>
+
+        <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-primary-container text-pretty">
+          Descubre hoteles boutique y resorts exclusivos con reserva inmediata y cancelación flexible.
+        </p>
+      </div>
+
+      <!-- Action Buttons -->
+      <div class="flex flex-col gap-gutter-md">
+        <!-- COMPONENT: button-primary -->
+        <button id="btn-open-login" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="w-full inline-flex items-center justify-center px-6 py-3.5 rounded bg-accent text-on-accent hover:opacity-95 active:scale-[0.98] transition-transform duration-state-change ease-state-change">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Iniciar sesión</span>
+        </button>
+
+        <!-- COMPONENT: button-secondary -->
+        <button id="btn-open-register" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="w-full inline-flex items-center justify-center px-6 py-3.5 rounded bg-light-surface text-light-primary hover:bg-light-surface-container-low active:scale-[0.98] transition-transform duration-state-change ease-state-change">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Registrarse</span>
+        </button>
+
+        <a id="btn-guest-explore" href="inicio.html" class="w-full inline-flex items-center justify-center gap-gutter-xs py-2.5 text-light-on-primary hover:text-accent transition-colors duration-state-change ease-state-change">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg underline underline-offset-4">Explorar como invitado</span>
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+        </a>
+      </div>
+    </main>
+
+    <!-- Interactive Auth Bottom Sheet -->
+    <div id="auth-sheet" class="hidden fixed inset-0 z-30 flex items-end justify-center bg-light-primary/60">
+      <div class="w-full max-w-[390px] bg-light-surface rounded-t-xl p-page-margin pb-8 flex flex-col gap-gutter-lg shadow-xl">
+        <div class="flex items-center justify-between">
+          <div>
+            <h2 id="auth-title" data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Iniciar sesión</h2>
+            <p id="auth-subtitle" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Accede a tus reservas y tarifas exclusivas</p>
+          </div>
+          <button id="btn-close-sheet" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Cerrar panel" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-low text-light-primary hover:bg-light-surface-container">
+            <span class="material-symbols-outlined text-[20px]">close</span>
+          </button>
+        </div>
+
+        <form id="auth-form" class="flex flex-col gap-gutter-md" novalidate>
+          <div id="register-name-wrap" class="hidden">
+            <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Nombre completo</span>
+              <input id="input-name" type="text" placeholder="Valeria Mendoza" class="w-full px-gutter-lg py-gutter-md rounded bg-light-surface border border-light-outline-variant text-body-lg text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            </label>
+          </div>
+
+          <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Correo electrónico</span>
+            <div class="relative flex items-center">
+              <span aria-hidden="true" class="material-symbols-outlined text-[20px] text-light-on-surface-variant absolute left-3 pointer-events-none">mail</span>
+              <input id="input-email" type="email" placeholder="valeria@novastay.com" value="valeria@novastay.com" class="w-full pl-10 pr-gutter-lg py-gutter-md rounded bg-light-surface border border-light-outline-variant text-body-lg text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            </div>
+          </label>
+
+          <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Contraseña</span>
+            <div class="relative flex items-center">
+              <span aria-hidden="true" class="material-symbols-outlined text-[20px] text-light-on-surface-variant absolute left-3 pointer-events-none">lock</span>
+              <input id="input-password" type="password" placeholder="••••••••" value="12345678" class="w-full pl-10 pr-gutter-lg py-gutter-md rounded bg-light-surface border border-light-outline-variant text-body-lg text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            </div>
+          </label>
+
+          <p id="auth-error" class="hidden font-body text-body-md text-light-error" role="alert"></p>
+
+          <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center px-6 py-3.5 rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container active:scale-[0.98] transition-transform duration-state-change ease-state-change">
+            <span id="auth-submit-label" data-design-text-token="label-lg" class="font-label text-label-lg">Continuar a NOVA STAY</span>
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var sheet = document.getElementById('auth-sheet');
+      var title = document.getElementById('auth-title');
+      var subtitle = document.getElementById('auth-subtitle');
+      var nameWrap = document.getElementById('register-name-wrap');
+      var submitLabel = document.getElementById('auth-submit-label');
+      var errorEl = document.getElementById('auth-error');
+      var mode = 'login';
+
+      function openSheet(nextMode) {
+        mode = nextMode;
+        errorEl.classList.add('hidden');
+        if (mode === 'register') {
+          title.textContent = 'Crear cuenta';
+          subtitle.textContent = 'Únete para guardar favoritos y gestionar reservas';
+          nameWrap.classList.remove('hidden');
+          submitLabel.textContent = 'Registrarme ahora';
+        } else {
+          title.textContent = 'Iniciar sesión';
+          subtitle.textContent = 'Accede a tus reservas y tarifas exclusivas';
+          nameWrap.classList.add('hidden');
+          submitLabel.textContent = 'Continuar a NOVA STAY';
+        }
+        sheet.classList.remove('hidden');
+      }
+
+      document.getElementById('btn-open-login').addEventListener('click', function () { openSheet('login'); });
+      document.getElementById('btn-open-register').addEventListener('click', function () { openSheet('register'); });
+      document.getElementById('btn-close-sheet').addEventListener('click', function () { sheet.classList.add('hidden'); });
+
+      document.getElementById('auth-form').addEventListener('submit', function (e) {
+        e.preventDefault();
+        var email = document.getElementById('input-email').value.trim();
+        var pass = document.getElementById('input-password').value.trim();
+        var name = document.getElementById('input-name').value.trim();
+
+        if (!email || !email.includes('@')) {
+          errorEl.textContent = 'Ingresa un correo electrónico válido.';
+          errorEl.classList.remove('hidden');
+          return;
+        }
+        if (pass.length < 6) {
+          errorEl.textContent = 'La contraseña debe tener al menos 6 caracteres.';
+          errorEl.classList.remove('hidden');
+          return;
+        }
+        if (mode === 'register' && !name) {
+          errorEl.textContent = 'Ingresa tu nombre completo para registrarte.';
+          errorEl.classList.remove('hidden');
+          return;
+        }
+        window.location.href = 'inicio.html';
+      });
+    })();
+  </script>
+
+
+</body></html>
