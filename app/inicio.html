@@ -1,0 +1,497 @@
+<!DOCTYPE html><html lang="es"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NOVA STAY — Inicio</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#C9A45C',
+        'on-accent': '#1B1B1E',
+        'accent-soft': '#FFEFD6',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-soft': '#DCFCE7',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'light-primary': '#0F2342',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1E3050',
+        'light-on-primary-container': '#D7E3FF',
+        'light-secondary': '#775A19',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFEFD6',
+        'light-on-secondary-container': '#412D00',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F7F8FA',
+        'light-on-background': '#1B1B1E',
+        'light-surface': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F5F3F6',
+        'light-surface-container': '#EFEDF0',
+        'light-surface-container-high': '#E9E7EB',
+        'light-on-surface': '#1B1B1E',
+        'light-on-surface-variant': '#5C5E66',
+        'light-outline': '#75777F',
+        'light-outline-variant': '#E1E2EB',
+        'dark-primary': '#B4C7EE',
+        'dark-on-primary': '#061B3A',
+        'dark-primary-container': '#1E3050',
+        'dark-on-primary-container': '#D7E3FF',
+        'dark-secondary': '#E8C176',
+        'dark-on-secondary': '#261900',
+        'dark-secondary-container': '#5D4200',
+        'dark-on-secondary-container': '#FFDEA4',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0D1117',
+        'dark-on-background': '#E4E2E5',
+        'dark-surface': '#131820',
+        'dark-surface-container-lowest': '#0D1117',
+        'dark-surface-container-low': '#1B212B',
+        'dark-surface-container': '#222936',
+        'dark-surface-container-high': '#2C3444',
+        'dark-on-surface': '#F2F0F3',
+        'dark-on-surface-variant': '#C5C6CF',
+        'dark-outline': '#8E9098',
+        'dark-outline-variant': '#2E3646',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '14px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '20px',
+        'section': '24px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Poppins"', 'sans-serif'],
+        'headline': ['"Poppins"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-lg': ['17px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['13px', { lineHeight: '19px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0.4px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '260ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Poppins:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-background text-light-on-background font-body antialiased">
+
+  <div class="min-h-screen w-full max-w-[390px] mx-auto bg-light-background flex flex-col pb-24">
+
+    <!-- Top Header: Personalized Greeting -->
+    <header class="px-page-margin pt-6 pb-4 flex items-center justify-between bg-light-surface border-b border-light-outline-variant">
+      <div class="flex items-center gap-gutter-md">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrAPeC9VjxaSbVkwVyRT4i53H03r8IQEt8JBeNjvud2lYeEkT20IcuJviv5Ne5QPhmGyQd1z9GoDHEbJUgmlScVfVMck0Xr9Cfz2UKOHz0kq1bjtnygT50m4sTEhVDBb03mHoFIgjDdMdoIuDtWGGfug_4GeJ9RhGkS41qYGFdS0gBjB3hBRvxyL-wqjMnMWVRbrnvyZxDHeB81cNJVrJgIjZNbxzD_etQvdwbYY0W9Lv8wL-n0Sn6rTqQ-9KuOl" alt="Valeria Mendoza" class="w-11 h-11 rounded-full object-cover border border-light-outline-variant">
+        <div class="flex flex-col">
+          <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Hola, Valeria</span>
+          <div class="flex items-center gap-gutter-xs">
+            <span class="material-symbols-outlined text-[16px] text-accent" style="font-variation-settings: &#39;FILL&#39; 1;">location_on</span>
+            <span data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface">Cartagena, Colombia</span>
+          </div>
+        </div>
+      </div>
+
+      <button id="btn-notifications" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Notificaciones" class="relative inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-low text-light-primary hover:bg-light-surface-container transition-colors duration-state-change ease-state-change">
+        <span class="material-symbols-outlined text-[20px]">notifications</span>
+        <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" role="status" aria-label="Nueva notificación" class="absolute top-2 right-2 w-2 h-2 rounded-full bg-accent"></span>
+      </button>
+    </header>
+
+    <!-- Main Scrollable Content -->
+    <main id="tab-home" class="px-page-margin pt-gutter-xl flex flex-col gap-section">
+
+      <!-- Interactive Search Card -->
+      <section aria-label="Buscador de hoteles" class="rounded-lg bg-light-surface border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md shadow-sm">
+        <div class="flex items-center justify-between">
+          <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">¿A dónde viajas?</h1>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary bg-accent-soft px-2.5 py-1 rounded-full">Mejor tarifa</span>
+        </div>
+
+        <!-- Destination Selector -->
+        <label class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Destino</span>
+          <div class="relative flex items-center">
+            <span aria-hidden="true" class="material-symbols-outlined text-[20px] text-light-primary absolute left-3 pointer-events-none">search</span>
+            <select id="search-destination" class="w-full pl-10 pr-8 py-2.5 rounded bg-light-surface-container-low border border-light-outline-variant text-body-lg text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              <option value="all">Todos los destinos</option>
+              <option value="Cartagena">Cartagena, Colombia</option>
+              <option value="Medellín">Medellín, Colombia</option>
+              <option value="Bariloche">Bariloche, Argentina</option>
+              <option value="Cancún">Cancún, México</option>
+            </select>
+          </div>
+        </label>
+
+        <!-- Check-in & Check-out Dates -->
+        <div class="grid grid-cols-2 gap-gutter-sm">
+          <label class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Entrada</span>
+            <input id="date-checkin" type="date" value="2026-12-12" class="w-full px-3 py-2 rounded bg-light-surface-container-low border border-light-outline-variant text-body-md text-light-on-surface tabular-nums focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+          </label>
+          <label class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Salida</span>
+            <input id="date-checkout" type="date" value="2026-12-15" class="w-full px-3 py-2 rounded bg-light-surface-container-low border border-light-outline-variant text-body-md text-light-on-surface tabular-nums focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+          </label>
+        </div>
+
+        <!-- Guests Stepper -->
+        <div class="flex items-center justify-between px-3 py-2 rounded bg-light-surface-container-low border border-light-outline-variant">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-[20px] text-light-primary">group</span>
+            <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Huéspedes</span>
+          </div>
+          <div class="flex items-center gap-gutter-md">
+            <button id="guests-dec" type="button" aria-label="Reducir huéspedes" class="w-7 h-7 rounded-full bg-light-surface border border-light-outline-variant text-light-primary flex items-center justify-center hover:bg-light-surface-container">
+              <span class="material-symbols-outlined text-[16px]">remove</span>
+            </button>
+            <span id="guests-count" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface tabular-nums w-4 text-center">2</span>
+            <button id="guests-inc" type="button" aria-label="Aumentar huéspedes" class="w-7 h-7 rounded-full bg-light-surface border border-light-outline-variant text-light-primary flex items-center justify-center hover:bg-light-surface-container">
+              <span class="material-symbols-outlined text-[16px]">add</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- COMPONENT: button-with-icon -->
+        <button id="btn-search-hotels" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm px-6 py-3 rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container active:scale-[0.98] transition-transform duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">search</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Buscar hoteles</span>
+        </button>
+      </section>
+
+      <!-- Accommodation Categories -->
+      <section aria-label="Categorías de alojamiento" class="flex flex-col gap-gutter-md">
+        <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">Categorías</h2>
+        <div id="category-pills" class="flex items-center gap-gutter-sm overflow-x-auto pb-1">
+          <button type="button" data-cat="all" class="cat-pill shrink-0 inline-flex items-center gap-gutter-xs px-4 py-2 rounded-full bg-light-primary text-light-on-primary">
+            <span class="material-symbols-outlined text-[16px]">apps</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md">Todos</span>
+          </button>
+          <button type="button" data-cat="Resort" class="cat-pill shrink-0 inline-flex items-center gap-gutter-xs px-4 py-2 rounded-full bg-light-surface border border-light-outline-variant text-light-on-surface-variant">
+            <span class="material-symbols-outlined text-[16px]">pool</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md">Resort</span>
+          </button>
+          <button type="button" data-cat="Boutique" class="cat-pill shrink-0 inline-flex items-center gap-gutter-xs px-4 py-2 rounded-full bg-light-surface border border-light-outline-variant text-light-on-surface-variant">
+            <span class="material-symbols-outlined text-[16px]">villa</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md">Boutique</span>
+          </button>
+          <button type="button" data-cat="Montaña" class="cat-pill shrink-0 inline-flex items-center gap-gutter-xs px-4 py-2 rounded-full bg-light-surface border border-light-outline-variant text-light-on-surface-variant">
+            <span class="material-symbols-outlined text-[16px]">landscape</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md">Montaña</span>
+          </button>
+          <button type="button" data-cat="Ciudad" class="cat-pill shrink-0 inline-flex items-center gap-gutter-xs px-4 py-2 rounded-full bg-light-surface border border-light-outline-variant text-light-on-surface-variant">
+            <span class="material-symbols-outlined text-[16px]">apartment</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md">Ciudad</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Special Offers Banner -->
+      <section aria-label="Ofertas especiales" class="rounded-lg bg-light-primary text-light-on-primary p-gutter-lg flex items-center justify-between gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <span data-component-id="badge-gold" data-component-type="badge" data-component-variant="status" class="self-start inline-flex items-center px-2.5 py-0.5 rounded-full bg-accent text-on-accent">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">Oferta -25%</span>
+          </span>
+          <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-primary">Escapada de Fin de Semana</h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-primary-container">Desayuno incluido y check-out tardío en hoteles seleccionados.</p>
+        </div>
+        <span class="material-symbols-outlined text-[32px] text-accent shrink-0">loyalty</span>
+      </section>
+
+      <!-- Featured Hotels -->
+      <section aria-label="Hoteles destacados" class="flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">Hoteles destacados</h2>
+          <span id="results-counter" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant tabular-nums">4 alojamientos</span>
+        </div>
+
+        <div id="hotels-list" class="flex flex-col gap-gutter-lg">
+          <!-- Rendered by inline script -->
+        </div>
+
+        <div id="empty-state" class="hidden rounded-lg bg-light-surface border border-light-outline-variant p-section text-center flex flex-col items-center gap-gutter-md">
+          <span class="material-symbols-outlined text-[36px] text-light-outline">search_off</span>
+          <p data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface">No encontramos hoteles con esos filtros</p>
+          <button id="btn-reset-filters" type="button" class="px-4 py-2 rounded bg-light-primary text-light-on-primary">
+            <span data-design-text-token="label-md" class="font-label text-label-md">Limpiar filtros</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Recommendations -->
+      <section aria-label="Recomendaciones para ti" class="flex flex-col gap-gutter-md">
+        <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">Recomendados para ti</h2>
+        <div class="rounded-lg bg-light-surface border border-light-outline-variant p-gutter-md flex items-center gap-gutter-md">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrB8M9D19WKEB2r4d2BC5JGfQ8AwdymkC_AeMT5rObxLRLOe1MpNwyfpEy9buhvCqe7-6wDPw4VczUyYBAeMPh1HXS_1cPy2GcOmYoOUtn7EkxpTIz3NxQbXwh9-KjtM8zQ8l6PnrBMuoPl6FOH4MyGNuQdKG-BIkvjcDDZUPQa5Z3NCmyWYEZXoZP6YKZVNEKF47FLP2GYeHMTiducsW9mudLKwz4Rwet4IJDormhu9Ht9voIJh3vSj5hkn" alt="Oasis Rooftop Hotel" class="w-20 h-20 rounded object-cover shrink-0">
+          <div class="flex-1 min-w-0 flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between gap-gutter-xs">
+              <h3 data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface truncate">Oasis Rooftop Suites</h3>
+              <div class="flex items-center gap-gutter-xs shrink-0">
+                <span class="material-symbols-outlined text-[15px] text-accent" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface tabular-nums">4.8</span>
+              </div>
+            </div>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Cancún · A 400 m de la playa</p>
+            <p data-design-text-token="label-lg" class="font-headline text-label-lg text-light-primary tabular-nums">$195 <span class="font-body text-body-md text-light-on-surface-variant">/ noche</span></p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Interactive Favorites Tab View -->
+    <main id="tab-favorites" class="hidden px-page-margin pt-gutter-xl flex flex-col gap-gutter-lg">
+      <div class="flex items-center justify-between">
+        <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">Mis favoritos</h1>
+        <span id="fav-count-label" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant tabular-nums">1 guardado</span>
+      </div>
+      <div id="favorites-list" class="flex flex-col gap-gutter-lg"></div>
+    </main>
+
+    <!-- Bottom Toast Feedback -->
+    <div id="toast-msg" class="hidden fixed bottom-24 left-1/2 -translate-x-1/2 z-40 px-4 py-2.5 rounded-full bg-light-primary text-light-on-primary shadow-lg">
+      <span id="toast-text" data-design-text-token="label-md" class="font-label text-label-md"></span>
+    </div>
+
+    <!-- Bottom Navigation (5 options) -->
+    <nav aria-label="Navegación principal" class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[390px] z-30 bg-light-surface border-t border-light-outline-variant px-2 py-2 grid grid-cols-5 items-center">
+      <button type="button" data-nav="home" class="nav-btn flex flex-col items-center gap-0.5 text-light-primary">
+        <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;">home</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Inicio</span>
+      </button>
+      <button type="button" data-nav="explore" class="nav-btn flex flex-col items-center gap-0.5 text-light-on-surface-variant hover:text-light-primary">
+        <span class="material-symbols-outlined text-[22px]">explore</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Explorar</span>
+      </button>
+      <button type="button" data-nav="bookings" class="nav-btn flex flex-col items-center gap-0.5 text-light-on-surface-variant hover:text-light-primary">
+        <span class="material-symbols-outlined text-[22px]">calendar_month</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Reservas</span>
+      </button>
+      <button type="button" data-nav="favorites" class="nav-btn flex flex-col items-center gap-0.5 text-light-on-surface-variant hover:text-light-primary">
+        <span class="material-symbols-outlined text-[22px]">favorite</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Favoritos</span>
+      </button>
+      <button type="button" data-nav="profile" class="nav-btn flex flex-col items-center gap-0.5 text-light-on-surface-variant hover:text-light-primary">
+        <span class="material-symbols-outlined text-[22px]">person</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Perfil</span>
+      </button>
+    </nav>
+  </div>
+
+  <script data-stitch-original-script="7fcd275e7ca1a373===../../images/nova_hotel_marina.jpg|||da8493313de62b09===../../images/nova_hotel_prado.jpg|||862a2d9f4a0dc75e===../../images/nova_hotel_andes.jpg|||35ce65c98963e61e===../../images/nova_hotel_oasis.jpg">
+    (function () {
+      var hotels = [
+        { id: 1, name: 'Grand Marina Resort', city: 'Cartagena', country: 'Colombia', category: 'Resort', price: 240, rating: 4.9, image: 'https://lh3.googleusercontent.com/aida/ALJJyrAHQskRFfP3dCi9SLK1gT0BDeXviA_w03-4J1GHOOROJGMqBLihOvXDhjOHqyvDIvDcCk8Ekfg02Da2iBu6liaWN57qDPtOejRfPorw2RyjCn5BxbQCUdaLcuNQz28gR74WqH25bNlGxbYAjqR1F-K_NYf4Ma4JnNInKahabtlWOb4efb3iQKWExqKatuxutsamqgnVQ4XrSpo5u0v8OwUUNXh5hURhcspUDsHmrLYcCclQehcU51rv4BnS', badge: 'Disponible', fav: true },
+        { id: 2, name: 'Casa Boutique Prado', city: 'Medellín', country: 'Colombia', category: 'Boutique', price: 165, rating: 4.8, image: 'https://lh3.googleusercontent.com/aida/ALJJyrCDPtbX0S7sjVCKTnq9W4zkNi4j4CcjlSTpYosOPlLL-A8rbFkiqs80hp_bwJrZ7DG1JbnyNJ5zur1CKYT0OIWYl0nctdTocKxYyzy8IIWk_32sobwdMW-Ta60NyJzQRJoL1Zle6DIzLv8z7dBq2R8m2_IhiMvj1-7ypZGOHEDXOcL6vuTjcKD0ILKkDdYelGP6wXbCjIAcsttoLqX9yOUkejLUq-43YtJ41sUfDu1PzMFyso_FUvrbBMyK', badge: 'Últimas 2', fav: false },
+        { id: 3, name: 'Refugio Los Andes', city: 'Bariloche', country: 'Argentina', category: 'Montaña', price: 210, rating: 4.9, image: 'https://lh3.googleusercontent.com/aida/ALJJyrAhs7ie7DA9OwacimOzCSwPewu3XLZxXT47_byzdXK-ahkatF0GAdh1hJMOoRT7KwanZ_ajSeVjICdc9b1fgZwb3Or9XqkTiwktXHCs_KVUHu6hQj5vXo-o4RoARHf9Bt16k9093jNVAOZo5xNE_Y5RGhLBiqWNzWrNw7uJx5T0dt6-7PdzrHIj96ZwbA1k-VKrFMiKJOp_ioPWq9RICEKaLYPRlmK0gEGEWLK55NemNLFW2wmoEdDuhtqS', badge: 'Disponible', fav: false },
+        { id: 4, name: 'Oasis Rooftop Suites', city: 'Cancún', country: 'México', category: 'Ciudad', price: 195, rating: 4.7, image: 'https://lh3.googleusercontent.com/aida/ALJJyrB8M9D19WKEB2r4d2BC5JGfQ8AwdymkC_AeMT5rObxLRLOe1MpNwyfpEy9buhvCqe7-6wDPw4VczUyYBAeMPh1HXS_1cPy2GcOmYoOUtn7EkxpTIz3NxQbXwh9-KjtM8zQ8l6PnrBMuoPl6FOH4MyGNuQdKG-BIkvjcDDZUPQa5Z3NCmyWYEZXoZP6YKZVNEKF47FLP2GYeHMTiducsW9mudLKwz4Rwet4IJDormhu9Ht9voIJh3vSj5hkn', badge: 'Oferta -25%', fav: false }
+      ];
+
+      var selectedCat = 'all';
+      var selectedDest = 'all';
+      var guests = 2;
+      var toastTimer = null;
+
+      function showToast(msg) {
+        var toast = document.getElementById('toast-msg');
+        document.getElementById('toast-text').textContent = msg;
+        toast.classList.remove('hidden');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () { toast.classList.add('hidden'); }, 2200);
+      }
+
+      function createHotelCard(hotel) {
+        var card = document.createElement('article');
+        card.setAttribute('data-component-id', 'card-elevated');
+        card.setAttribute('data-component-type', 'card');
+        card.setAttribute('data-component-variant', 'elevated');
+        card.className = 'rounded-lg bg-light-surface border border-light-outline-variant overflow-hidden shadow-sm';
+        card.innerHTML =
+          '<div class="relative h-44 bg-light-surface-container">' +
+            '<img src="' + hotel.image + '" alt="' + hotel.name + '" class="w-full h-full object-cover" />' +
+            '<button type="button" data-fav-id="' + hotel.id + '" aria-label="Guardar en favoritos" class="fav-toggle absolute top-3 right-3 w-9 h-9 rounded-full bg-light-surface/90 text-light-primary flex items-center justify-center shadow-sm">' +
+              '<span class="material-symbols-outlined text-[20px] ' + (hotel.fav ? 'text-light-error' : 'text-light-primary') + '" style="' + (hotel.fav ? "font-variation-settings: 'FILL' 1;" : '') + '">' + (hotel.fav ? 'favorite' : 'favorite_border') + '</span>' +
+            '</button>' +
+            '<span class="absolute bottom-3 left-3 px-2.5 py-1 rounded-full bg-light-surface/95 text-light-primary font-label text-label-sm">' + hotel.category + '</span>' +
+          '</div>' +
+          '<div class="p-gutter-lg flex flex-col gap-gutter-sm">' +
+            '<header class="flex items-start justify-between gap-gutter-sm">' +
+              '<div>' +
+                '<h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">' + hotel.name + '</h3>' +
+                '<p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">' + hotel.city + ', ' + hotel.country + '</p>' +
+              '</div>' +
+              '<div class="flex items-center gap-gutter-xs shrink-0">' +
+                '<span class="material-symbols-outlined text-[16px] text-accent" style="font-variation-settings: \'FILL\' 1;">star</span>' +
+                '<span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface tabular-nums">' + hotel.rating.toFixed(1) + '</span>' +
+              '</div>' +
+            '</header>' +
+            '<div class="flex items-center justify-between pt-gutter-xs border-t border-light-outline-variant">' +
+              '<p data-design-text-token="title-md" class="font-headline text-title-md text-light-primary tabular-nums">$' + hotel.price + ' <span class="font-body text-body-md text-light-on-surface-variant">/ noche</span></p>' +
+              '<span data-design-text-token="label-md" class="font-label text-label-md text-light-secondary">' + hotel.badge + '</span>' +
+            '</div>' +
+          '</div>';
+        return card;
+      }
+
+      function renderHotels() {
+        var list = document.getElementById('hotels-list');
+        var empty = document.getElementById('empty-state');
+        var counter = document.getElementById('results-counter');
+        var filtered = hotels.filter(function (h) {
+          var matchCat = selectedCat === 'all' || h.category === selectedCat;
+          var matchDest = selectedDest === 'all' || h.city === selectedDest;
+          return matchCat && matchDest;
+        });
+        list.innerHTML = '';
+        counter.textContent = filtered.length + (filtered.length === 1 ? ' alojamiento' : ' alojamientos');
+        if (filtered.length === 0) {
+          empty.classList.remove('hidden');
+        } else {
+          empty.classList.add('hidden');
+          filtered.forEach(function (h) { list.appendChild(createHotelCard(h)); });
+        }
+        renderFavorites();
+      }
+
+      function renderFavorites() {
+        var favList = document.getElementById('favorites-list');
+        var favLabel = document.getElementById('fav-count-label');
+        var favs = hotels.filter(function (h) { return h.fav; });
+        favLabel.textContent = favs.length + (favs.length === 1 ? ' guardado' : ' guardados');
+        favList.innerHTML = '';
+        if (favs.length === 0) {
+          favList.innerHTML = '<div class="rounded-lg bg-light-surface border border-light-outline-variant p-section text-center"><p class="font-body text-body-md text-light-on-surface-variant">Aún no tienes hoteles guardados en favoritos.</p></div>';
+        } else {
+          favs.forEach(function (h) { favList.appendChild(createHotelCard(h)); });
+        }
+      }
+
+      document.addEventListener('click', function (e) {
+        var favBtn = e.target.closest('.fav-toggle');
+        if (favBtn) {
+          var id = Number(favBtn.getAttribute('data-fav-id'));
+          hotels = hotels.map(function (h) {
+            if (h.id === id) {
+              h.fav = !h.fav;
+              showToast(h.fav ? 'Guardado en favoritos' : 'Eliminado de favoritos');
+            }
+            return h;
+          });
+          renderHotels();
+        }
+      });
+
+      document.querySelectorAll('.cat-pill').forEach(function (pill) {
+        pill.addEventListener('click', function () {
+          selectedCat = pill.getAttribute('data-cat');
+          document.querySelectorAll('.cat-pill').forEach(function (p) {
+            p.className = 'cat-pill shrink-0 inline-flex items-center gap-gutter-xs px-4 py-2 rounded-full bg-light-surface border border-light-outline-variant text-light-on-surface-variant';
+          });
+          pill.className = 'cat-pill shrink-0 inline-flex items-center gap-gutter-xs px-4 py-2 rounded-full bg-light-primary text-light-on-primary';
+          renderHotels();
+        });
+      });
+
+      document.getElementById('btn-search-hotels').addEventListener('click', function () {
+        selectedDest = document.getElementById('search-destination').value;
+        renderHotels();
+        showToast('Mostrando disponibilidad para ' + guests + ' huéspedes');
+      });
+
+      document.getElementById('btn-reset-filters').addEventListener('click', function () {
+        selectedCat = 'all';
+        selectedDest = 'all';
+        document.getElementById('search-destination').value = 'all';
+        renderHotels();
+      });
+
+      document.getElementById('guests-inc').addEventListener('click', function () {
+        if (guests < 6) guests += 1;
+        document.getElementById('guests-count').textContent = guests;
+      });
+
+      document.getElementById('guests-dec').addEventListener('click', function () {
+        if (guests > 1) guests -= 1;
+        document.getElementById('guests-count').textContent = guests;
+      });
+
+      document.querySelectorAll('.nav-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var target = btn.getAttribute('data-nav');
+          if (target === 'home') {
+            document.getElementById('tab-home').classList.remove('hidden');
+            document.getElementById('tab-favorites').classList.add('hidden');
+          } else if (target === 'favorites') {
+            document.getElementById('tab-home').classList.add('hidden');
+            document.getElementById('tab-favorites').classList.remove('hidden');
+          } else {
+            showToast('Vista "' + btn.querySelector('span:last-child').textContent + '" lista para el siguiente paso');
+            return;
+          }
+          document.querySelectorAll('.nav-btn').forEach(function (b) {
+            b.className = 'nav-btn flex flex-col items-center gap-0.5 text-light-on-surface-variant hover:text-light-primary';
+            b.querySelector('.material-symbols-outlined').style.fontVariationSettings = '';
+          });
+          btn.className = 'nav-btn flex flex-col items-center gap-0.5 text-light-primary';
+          btn.querySelector('.material-symbols-outlined').style.fontVariationSettings = "'FILL' 1";
+        });
+      });
+
+      renderHotels();
+    })();
+  </script>
+
+
+</body></html>
